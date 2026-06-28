@@ -1,0 +1,89 @@
+[2026-04-15 15:22:28] INFO - Download del modello in corso da: https://github.com/Profession-AI/progetti-python/raw/refs/heads/main/Messa%20in%20produzione%20di%20un%20sistema%20per%20il%20riconoscimento%20della%20lingua%20di%20testi%20per%20un%20museo/languagedetectionpipeline.pkl
+[2026-04-15 15:22:29] ERROR - Errore durante il download del modello: 404 Client Error: Not Found for url: https://github.com/Profession-AI/progetti-python/raw/refs/heads/main/Messa%20in%20produzione%20di%20un%20sistema%20per%20il%20riconoscimento%20della%20lingua%20di%20testi%20per%20un%20museo/languagedetectionpipeline.pkl
+[2026-04-15 15:26:40] INFO - Il modello non esiste in locale. Avvio costruzione del modello...
+[2026-04-15 15:26:40] INFO - Download del dataset da: https://raw.githubusercontent.com/Profession-AI/progetti-ml/refs/heads/main/Modello%20per%20l'identificazione%20della%20lingua%20dei%20testi%20di%20un%20museo/museo_descrizioni.csv
+[2026-04-15 15:26:40] INFO - Dataset caricato: 294 righe, colonne: ['Testo', 'Codice Lingua']
+[2026-04-15 15:27:44] INFO - Il modello non esiste in locale. Avvio costruzione del modello...
+[2026-04-15 15:27:44] INFO - Download del dataset da: https://raw.githubusercontent.com/Profession-AI/progetti-ml/refs/heads/main/Modello%20per%20l'identificazione%20della%20lingua%20dei%20testi%20di%20un%20museo/museo_descrizioni.csv
+[2026-04-15 15:27:45] INFO - Dataset caricato: 294 righe, colonne: ['Testo', 'Codice Lingua']
+[2026-04-15 15:27:45] INFO - Addestramento del modello in corso...
+[2026-04-15 15:27:45] INFO - Modello addestrato con successo.
+[2026-04-15 15:27:45] INFO - Modello salvato in: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-15 15:27:45] INFO - Avvio del server API Museum Language Detection...
+[2026-04-15 15:27:48] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-15 15:27:48] INFO - Modello caricato con successo.
+[2026-04-15 15:27:48] INFO - Avvio del server API Museum Language Detection...
+[2026-04-15 15:29:58] INFO - RICHIESTA - Testo: 'Questo è un esempio di testo in italiano....' | RISPOSTA - Lingua: IT, Confidence: 0.6599
+[2026-04-15 15:30:38] INFO - RICHIESTA - Testo: 'Ceci est un exemple de texte en français....' | RISPOSTA - Lingua: EN, Confidence: 0.4467
+[2026-04-15 15:31:12] WARNING - Campo 'text' mancante nella richiesta.
+[2026-04-15 15:31:42] INFO - RICHIESTA - Testo: 'This is an example of a text in French....' | RISPOSTA - Lingua: EN, Confidence: 0.6324
+[2026-04-15 15:31:50] INFO - RICHIESTA - Testo: 'Ceci est un exemple de texte en français....' | RISPOSTA - Lingua: EN, Confidence: 0.4467
+[2026-04-15 15:32:07] INFO - RICHIESTA - Testo: 'Dies ist ein Beispieltext auf Französisch....' | RISPOSTA - Lingua: DE, Confidence: 0.6181
+[2026-04-15 15:32:25] INFO - RICHIESTA - Testo: 'Ова е пример за текст на француски јазик....' | RISPOSTA - Lingua: EN, Confidence: 0.5702
+[2026-04-15 15:34:13] WARNING - Testo vuoto ricevuto.
+[2026-04-15 15:34:38] INFO - RICHIESTA - Testo: 'shfnwe wn fjshn wfhsn...' | RISPOSTA - Lingua: EN, Confidence: 0.6676
+[2026-04-15 15:34:46] INFO - RICHIESTA - Testo: 'n...' | RISPOSTA - Lingua: EN, Confidence: 0.5005
+[2026-04-16 14:42:47] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 14:42:47] INFO - Modello caricato con successo.
+[2026-04-16 14:42:47] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 14:42:50] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 14:42:50] INFO - Modello caricato con successo.
+[2026-04-16 14:42:50] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 14:43:17] WARNING - RICHIESTA RIFIUTATA - Testo: 'questo è un testo...' | Confidence troppo bassa: 0.4174 (soglia: 0.6)
+[2026-04-16 14:43:33] INFO - RICHIESTA - Testo: 'questo è un testo in italiano...' | RISPOSTA - Lingua: IT, Confidence: 0.6397
+[2026-04-16 14:44:09] INFO - RICHIESTA - Testo: 'f ewg t rtrt  ta rtjtr t  t thfeh luk <reg...' | RISPOSTA - Lingua: EN, Confidence: 0.6655
+[2026-04-16 14:51:49] INFO - RICHIESTA - Testo: 'that...' | RISPOSTA - Lingua: EN, Confidence: 0.6078
+[2026-04-16 14:51:57] WARNING - RICHIESTA RIFIUTATA - Testo: 'questo...' | Confidence troppo bassa: 0.3459 (soglia: 0.6)
+[2026-04-16 14:58:28] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 14:58:28] INFO - Modello caricato con successo.
+[2026-04-16 14:58:28] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 14:58:31] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 14:58:31] INFO - Modello caricato con successo.
+[2026-04-16 14:58:31] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 14:58:40] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'quello...' | Lingua suggerita: IT, Confidence: 0.4226 (soglia: 0.6)
+[2026-04-16 14:58:59] INFO - RICHIESTA - Testo: 'that...' | RISPOSTA - Lingua: EN, Confidence: 0.6078
+[2026-04-16 14:59:09] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'questo e quello...' | Lingua suggerita: IT, Confidence: 0.4458 (soglia: 0.6)
+[2026-04-16 14:59:16] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'questo e quello è un testo...' | Lingua suggerita: IT, Confidence: 0.4925 (soglia: 0.6)
+[2026-04-16 14:59:58] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'gun afjwefnoij kdf0i psr ?? jpofU89/&/%£$%shfk aikofsjn...' | Lingua suggerita: EN, Confidence: 0.4557 (soglia: 0.6)
+[2026-04-16 15:00:07] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'gun afjwefnoij ?? jpofU89/&/%£$%shfk aikofsjn...' | Lingua suggerita: EN, Confidence: 0.4592 (soglia: 0.6)
+[2026-04-16 15:00:17] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: '123465789987645311597896431541...' | Lingua suggerita: DE, Confidence: 0.4431 (soglia: 0.6)
+[2026-04-16 15:00:59] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'dieses...' | Lingua suggerita: DE, Confidence: 0.5226 (soglia: 0.6)
+[2026-04-16 15:01:11] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'das...' | Lingua suggerita: DE, Confidence: 0.4351 (soglia: 0.6)
+[2026-04-16 15:03:53] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'quello...' | Lingua suggerita: IT, Confidence: 0.4226 (soglia: 0.6)
+[2026-04-16 15:05:38] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:05:38] INFO - Modello caricato con successo.
+[2026-04-16 15:05:38] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 15:05:49] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:05:49] INFO - Modello caricato con successo.
+[2026-04-16 15:05:49] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 15:07:42] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:07:42] INFO - Modello caricato con successo.
+[2026-04-16 15:07:42] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 15:07:53] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:07:53] INFO - Modello caricato con successo.
+[2026-04-16 15:07:53] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 15:08:08] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:08:08] INFO - Modello caricato con successo.
+[2026-04-16 15:08:08] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 15:08:11] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:08:11] INFO - Modello caricato con successo.
+[2026-04-16 15:08:11] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 15:08:11] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'quello...' | Lingua suggerita: IT, Confidence: 0.4226 (soglia: 0.6)
+[2026-04-16 15:08:20] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'la...' | Lingua suggerita: IT, Confidence: 0.5048 (soglia: 0.6)
+[2026-04-16 15:12:08] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:12:08] INFO - Modello caricato con successo.
+[2026-04-16 15:12:08] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 15:14:29] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:14:29] INFO - Modello caricato con successo.
+[2026-04-16 15:14:29] INFO - Avvio del server API Museum Language Detection...
+[2026-04-16 15:14:30] INFO - RICHIESTA - Testo: 'that...' | RISPOSTA - Lingua: EN, Confidence: 0.6078
+[2026-04-16 15:14:36] WARNING - RICHIESTA CON BASSA CONFIDENCE - Testo: 'diesis...' | Lingua suggerita: DE, Confidence: 0.5388 (soglia: 0.6)
+[2026-04-16 15:17:57] INFO - Caricamento del modello da: D:\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-16 15:17:57] INFO - Modello caricato con successo.
+[2026-04-16 15:17:57] INFO - Avvio del server API Museum Language Detection...
+[2026-04-19 01:29:36] INFO - Caricamento del modello da: I:\WD red Files\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-19 01:29:36] INFO - Modello caricato con successo.
+[2026-04-19 01:29:36] INFO - Avvio del server API Museum Language Detection...
+[2026-04-19 01:29:38] INFO - Caricamento del modello da: I:\WD red Files\PROJECT\PHYTON\ProfessionAI\PROJECT-Api-Museum-Text\language_detection_pipeline.pkl
+[2026-04-19 01:29:38] INFO - Modello caricato con successo.
+[2026-04-19 01:29:38] INFO - Avvio del server API Museum Language Detection...
